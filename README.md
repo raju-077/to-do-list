@@ -1,16 +1,48 @@
-# React + Vite
+# 📝 React Todo List Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive, component-based Todo List application built using **React** and **Vite**. This project allows users to dynamically add and remove tasks from a list with instant UI updates.
 
-Currently, two official plugins are available:
+## 🚀 Live Demo
+🔗 https://to-do-list-rho-seven-96.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
+*   **Add Tasks**: Input text and submit via form to instantly append to the list.
+*   **Remove Tasks**: Click the "Remove" button on individual cards to delete specific tasks.
+*   **Component Architecture**: Separated layout using structured child components (`Header`, `Main`, `Card`, `Footer`).
+*   **Callback Communication**: Implements parent-child prop functions to communicate data back up to the main array state.
 
-## React Compiler
+## 🛠️ Tech Stack
+*   **Frontend Library**: React (Functional Components & Hooks)
+*   **Build Tool**: Vite
+*   **Styling**: CSS3
+*   **Hosting**: Vercel
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 💻 Getting Started Locally
 
-## Expanding the ESLint configuration
+Follow these steps to run the project on your machine:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/raju-077/to-do-list.git
+   ```
+
+2. **Navigate into the project folder:**
+   ```bash
+   cd my-react-app
+   ```
+
+3. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+   Open [http://localhost:5173](http://localhost:5173) in your browser to see the app running.
+
+## 👤 Author
+* **Nelli Hari Krishna Raju**
+* LinkedIn: [Nelli Hari](https://www.linkedin.com/in/nelli-hari-736696257/)
+* Email: nelliharikrishnaraju@gmail.com
